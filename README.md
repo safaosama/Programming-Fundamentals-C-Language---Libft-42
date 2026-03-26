@@ -157,5 +157,6 @@ AI tools (such as ChatGPT) were used for:
 
 ## ✨ Author
 
-Developed by a student at **42 Irbid** as part of the 42 curriculum.
+👨‍💻 Developed by **Safa Osama**  
+🎓 Student at **42 Irbid** .
 
